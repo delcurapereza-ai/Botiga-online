@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <title>Sobre mi - El Meu Portfolio</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="../index.html">Inici</a></li>
+                <li><a href="categories.html">Categories</a></li>
+                <li><a href="sobre_mi.html">Sobre mi</a></li>
+                <li><a href="estudis.html">Estudis</a></li>
+                <li><a href="contacta.html">Contacta</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="contingut-principal">
+        <h1>Contacta amb mí</h1>
+        <p>Contacta amb mi per més informació.</p>
+
+<form action="#" method="post">
+    <label for="nom">Nom complet</label>
+    <input type="text" id="nom" name="nom" placeholder="" required><br>
+
+    <label for="telefon">Telefon</label>
+    <input type="text" id="telefon" name="telefon" placeholder="9xifres" required><br>
+
+    <label for="email">Correu electrònic</label>
+    <input type="email" id="email" name="email" placeholder="" required><br>
+
+    <label for="Dia de naixement">Dia de naixement</label>
+    <input type="date" id="dia de naixement" name="dia de naixement" placeholder="" required><br>
+
+    <label for="assumpte">Assumpte</label>
+    <input type="text" id="assumpte" name="assumpte" placeholder="Motiu del missatge..." required><br>
+    
+
+    <label for="pais">País</label>
+    <select name="pais" id="pais">
+        <option value="">Tria un país</option>
+        <option value="es">Espanya</option>
+        <option value="ad">Andorra</option>
+        <option value="fr">França</option>
+    </select><br><br>
+    
+    <label for="ciutat">Ciutat</label>
+    <input type="text" id="ciutat" name="ciutat" placeholder="" required><br>
+
+    <label for="missatge">Missatge</label>
+    <textarea id="missatge" name="missatge" placeholder="Escriu el teu missatge aquí..." required></textarea><br>
+
+    <button type="submit">Enviar missatge</button>
+    <fieldset>
+     <legend>Perfil tècnic</legend>
+     <p>
+        <label for="experiencia">Anys d'experiencia</label><br>
+        <input type="range" id="experiencia" name="experiencia" min="0" max="20">
+     <p>
+    </fieldset>
+
+<fieldset>
+    <legend>Llenguatges que domines</legend>
+    <div class="llista-opcions">
+        <label><input type="checkbox" name="llenguatges" value="html"> HTML</label>
+        <label><input type="checkbox" name="llenguatges" value="css"> CSS</label>
+        <label><input type="checkbox" name="llenguatges" value="js"> JavaScript</label>
+        <label><input type="checkbox" name="llenguatges" value="php"> PHP</label>
+        <label><input type="checkbox" name="llenguatges" value="python"> Python</label>
+        <label><input type="checkbox" name="llenguatges" value="java"> Java</label>
+    </div>
+</fieldset>
+<fieldset>
+    <legend>Nivell d'Anglès</legend>
+    <div class="llista-opcions">
+        <label><input type="radio" name="angles" value="a2"> A2</label>
+        <label><input type="radio" name="angles" value="b1"> B1</label>
+        <label><input type="radio" name="angles" value="b2"> B2</label>
+        <label><input type="radio" name="angles" value="c1"> C1</label>
+</fieldset>
+<fieldset>
+    <legend>Rols preferits</legend>
+    <p>Frontend</p>
+    <p>Backend</p>
+    <p>DevOps</p>
+    <p>Dades</p>
+</fieldset>
+<label for="github">URL de Github</label>
+<input type="url" id="github" name="github" placeholder="https://github.com/delcurapereza-ai/El-meu-repositori">
+</form>
+
+    </div>
+    <footer>
+        <p>&copy; 2026 El Meu Portfolio. Tots els drets reservats.</p>
+    </footer>
+</body>
