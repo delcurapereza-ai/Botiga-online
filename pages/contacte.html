@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacta'ns - PerfumRoyal</title>
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="top-bar">
+      <a href="../index.html" class="brand-logo"><span>Perfum</span>Royal</a>
+      <a href="cistell.html" class="cart-link">Cistell (3)</a>
+    </div>
+    <nav class="sub-nav" aria-label="Navegació principal">
+      <a href="Perfumes.html">Perfumes</a>
+      <a href="contacte.html">Contacta'ns</a>
+    </nav>
+  </header>
+
+  <main class="main-container">
+    <div class="contact-wrapper">
+      <h1 class="page-title">Contacta'ns</h1>
+      <p class="page-subtitle">Tens algun dubte sobre una fragància o una comanda? Escriu-nos i et respondrem en 24 hores.</p>
+
+      <form class="contact-form" action="#" method="post">
+        <fieldset class="form-fieldset">
+          <legend>Les teves dades</legend>
+
+          <div class="form-group">
+            <label class="form-label" for="nom">Nom i cognoms</label>
+            <input class="form-control" type="text" id="nom" name="nom" required>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="correu">Correu electrònic</label>
+            <input class="form-control" type="email" id="correu" name="correu" required>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="telefon">Telèfon (opcional)</label>
+            <input class="form-control" type="tel" id="telefon" name="telefon" placeholder="9 xifres" pattern="[0-9]{9}">
+          </div>
+        </fieldset>
+
+        <fieldset class="form-fieldset">
+          <legend>La teva consulta</legend>
+
+          <div class="form-group">
+            <label class="form-label" for="motiu">Motiu del contacte</label>
+            <select class="form-control" id="motiu" name="motiu">
+              <option value="" selected>Tria un motiu</option>
+              <option value="producte">Dubte sobre un perfum</option>
+              <option value="comanda">Estat d'una comanda</option>
+              <option value="devolucio">Canvi o devolució</option>
+              <option value="altres">Altres</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="comanda">Número de comanda (opcional)</label>
+            <input class="form-control" type="text" id="comanda" name="comanda" placeholder="Per exemple: PR-12345">
+          </div>
+
+          <div class="radio-box">
+            <p class="radio-box-title">Com prefereixes que et contestem?</p>
+            <div class="radio-options">
+              <label>
+                <input type="radio" name="resposta" value="correu" checked>
+                Per correu
+              </label>
+              <label>
+                <input type="radio" name="resposta" value="telefon">
+                Per telèfon
+              </label>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="missatge">Missatge</label>
+            <textarea class="form-control" id="missatge" name="missatge" placeholder="Explica'ns en què et podem ajudar..." required></textarea>
+          </div>
+        </fieldset>
+
+        <label class="privacy-check">
+          <input type="checkbox" name="privacitat" required>
+          He llegit i accepto la política de privacitat.
+        </label>
+
+        <div class="form-actions">
+          <button type="reset" class="btn-secondary">Esborra-ho tot</button>
+          <button type="submit" class="btn-primary">Envia el missatge</button>
+        </div>
+      </form>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-line"></div>
+    <p>&copy; 2026 PerfumRoyal · Pàgina de pràctiques</p>
+  </footer>
+</body>
+</html>
